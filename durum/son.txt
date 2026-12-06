@@ -1,3 +1,3 @@
-tarih: 2026-12-05
-son-calistirma: 2026-12-05T05:13:30Z
+tarih: 2026-12-06
+son-calistirma: 2026-12-06T03:26:17Z
 calisma-saniyesi: 21000
